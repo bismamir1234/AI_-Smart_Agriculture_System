@@ -1,0 +1,72 @@
+{
+  "task": "regression",
+  "dataset": "datasets/crop_yield.csv",
+  "target": "Yield",
+  "unit_note": "Reported yield per hectare (tonnes/ha for most crops; Coconut nuts/ha excluded; review Cotton(lint)/Jute/Mesta bales).",
+  "features": [
+    "Crop",
+    "Season",
+    "State",
+    "Crop_Year",
+    "Area",
+    "Annual_Rainfall",
+    "Fertilizer",
+    "Pesticide",
+    "Fertilizer_per_ha",
+    "Pesticide_per_ha"
+  ],
+  "excluded_leakage_features": [
+    "Production"
+  ],
+  "excluded_incompatible_crops": [
+    "Coconut"
+  ],
+  "num_train_rows": 15265,
+  "num_test_rows": 4215,
+  "split_mode": "chronological",
+  "train_years": [
+    1997,
+    2015
+  ],
+  "test_years": [
+    2016,
+    2019
+  ],
+  "best_model": "Random Forest Regressor",
+  "selection_criterion": "Lowest test RMSE (tie-break: highest R2 Score, lowest MAE)",
+  "model_path": "models/yield_regressor.pkl",
+  "artifacts": {
+    "actual_vs_predicted": "assets/regression_actual_vs_predicted.png",
+    "comparison_chart": "assets/regression_model_comparison.png"
+  },
+  "models": [
+    {
+      "Model": "Random Forest Regressor",
+      "MAE": 1.4532621858301225,
+      "MSE": 88.25926779597405,
+      "RMSE": 9.394640376085402,
+      "R2 Score": 0.5290240972871125
+    },
+    {
+      "Model": "Linear Regression",
+      "MAE": 3.2006663666511312,
+      "MSE": 89.54343347258956,
+      "RMSE": 9.462739216135546,
+      "R2 Score": 0.5221714334946256
+    },
+    {
+      "Model": "Gradient Boosting Regressor",
+      "MAE": 2.2225239892682005,
+      "MSE": 102.06647467096737,
+      "RMSE": 10.10279538894891,
+      "R2 Score": 0.4553450165029166
+    },
+    {
+      "Model": "Decision Tree Regressor",
+      "MAE": 1.5258370339841045,
+      "MSE": 113.97140127048961,
+      "RMSE": 10.675738909812734,
+      "R2 Score": 0.3918170302420062
+    }
+  ]
+}

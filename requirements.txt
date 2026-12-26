@@ -1,0 +1,32 @@
+# AI Smart Agriculture Prediction System — Python Dependencies
+# ------------------------------------------------------------------
+# Install all libraries inside your activated virtual environment:
+#     pip install -r requirements.txt
+# ------------------------------------------------------------------
+
+# Data loading, cleaning, and manipulation (CSV tables, DataFrames)
+pandas
+
+# Numerical computing, arrays, and mathematical operations
+numpy
+
+# Core plotting library for charts and graphs
+matplotlib
+
+# Statistical data visualization built on top of matplotlib
+seaborn
+
+# Machine Learning algorithms, preprocessing, and model evaluation
+scikit-learn
+
+# Web framework for building the interactive project demo/UI
+streamlit
+
+# Interactive charts and visualizations for analytics & model evaluation
+plotly
+
+# Saving and loading trained Machine Learning models to/from disk
+joblib
+
+# Interactive notebooks for Exploratory Data Analysis (EDA) and experiments
+jupyter
